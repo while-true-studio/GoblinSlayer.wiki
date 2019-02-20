@@ -42,7 +42,7 @@ El HUD en pantalla está compuesto por los siguientes elementos
 6. **Avatar**: Un icono que represente al jugador, irá cambiando en función del *modo de rabia*.
 7. **Vida de *boss***: Visible cuando se está en batalla con un boss, representa la vida del *boss* principal con el que se está luchado.
 
-[](https://imgur.com/a/JiZSkvv)
+![](https://imgur.com/a/JiZSkvv)
 
 
 ### 2. Jugabilidad
