@@ -96,20 +96,8 @@ Las niveles dispondrán de dos zonas direfenciables:
 - *Habitación del boss*: al final de la cueva habrá una gran habitación donde estará el boss y ocurrirá la batalla final del nivel.
 
 Los niveles tendrán a lo largo de su recorrido distintos puntos de *trigger*, mediante los cuales se activarán unos *spawners* específicos de los enemigos, que serán puntos donde se instancien éstos. Estos puntos de *trigger* se activarán una sola vez, por lo que volver a pasar por ellos no activará de nuevo los *spawners*.
-##### 3.2.1 Nivel 1
-
-- *Cueva*: zona en la que el jugador se enfrentará a enemigos comunes.
-- *Habitación del boss*: zona en la que el jugador se enfrentará a enemigos comunes y al enemigo final del nivel.
-
-Una vez se haya completado este nivel, el enemigo final de éste será tratado en posteriores niveles como un enemigo común, por lo que podrá aparecer tanto en la zona de *Cueva* como en la zona de *Habitación del boss*. 
-##### 3.2.2 Nivel 2
-- *Cueva*: zona en la que el jugador se enfrentará a enemigos comunes (incluyendo el enemigo final del nivel anterior). 
-- *Habitación del boss*: zona en la que el jugador se enfrentará a enemigos comunes y al enemigo final del nivel. 
-
-Una vez se haya completado este nivel, el enemigo final de éste será tratado en posteriores niveles como un enemigo común, por lo que podrá aparecer tanto en la zona de *Cueva* como en la zona de *Habitación del boss*. 
-##### 3.2.3 Nivel 3
-- *Cueva*: zona en la que el jugador se enfrentará a enemigos comunes (incluyendo los enemigos finales de los niveles previos).
-- *Habitación del boss*: zona en la que el jugador se enfrentará a enemigos comunes y al enemigo final del nivel. 
+##### Niveles 1 y 2
+En estos niveles aparecerán los [enemigos comunes](#ene_com)
 #### 3.3 Personajes
 ##### 3.3.1 Personaje principal
 *Goblin Slayer* es el protagonista y recibe su nombre por su dedicación a matar goblins de manera exclusiva. Aprendió a utilizar magia y es habilidoso en el manejo de la espada y el escudo. Es inteligente, solitario y precavido. 
@@ -117,7 +105,7 @@ Una vez se haya completado este nivel, el enemigo final de éste será tratado e
 Los goblins son criaturas salvajes, sangrientas y sin piedad que se alojan en cuevas o mazmorras. Dentro su especie existen jerarquías, siendo el rey el más fuerte y, por ello, el que gobierna su sociedad. 
 
 Estos enemigos se pueden clasificar en dos grupos: enemigos comunes y enemigos finales.
-- **Enemigos comunes**: este grupo está compuesto por: *Kamikaze*, *Arquero* e *Infantería*.
+- <a name ="ene_com"> **Enemigos comunes**</a>: este grupo está compuesto por: *Kamikaze*, *Arquero* e *Infantería*.
 - **Enemigos finales**: este grupo está compuesto por *Chamán*, *Trasgo* y *King*.
 
 ###### 3.3.2.1 Kamikaze
