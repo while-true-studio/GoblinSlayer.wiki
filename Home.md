@@ -1,3 +1,3 @@
 Welcome to the GoblinSlayer wiki!
 Index:
-- [GDD]()
+- [GDD](https://github.com/while-true-studio/GoblinSlayer/wiki/GDD)
