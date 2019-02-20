@@ -97,8 +97,13 @@ Las niveles dispondrán de dos zonas direfenciables:
 - *Habitación del boss*: al final de la cueva habrá una gran habitación donde estará el boss y ocurrirá la batalla final del nivel.
 
 Los niveles tendrán a lo largo de su recorrido distintos puntos de *trigger*, mediante los cuales se activarán unos *spawners* específicos de los enemigos, que serán puntos donde se instancien éstos. Estos puntos de *trigger* se activarán una sola vez, por lo que volver a pasar por ellos no activará de nuevo los *spawners*.
-##### Niveles 1 y 2
-En estos niveles aparecerán los [enemigos comunes](#ene_com) 
+##### Nivel 1
+En la cueva aparecen [enemigos comunes](#ene_com), siendo el jefe final un [Chaman](#chaman).
+##### Nivel 2
+En la cueva aparecen [enemigos comunes](#ene_com), siendo mayor la dificultad en referencia al Nivel 1. El jefe final es un [Trasgo](#trasgo).
+##### Nivel 3
+Será el nivel de mayor dificultad. En la cueva aparecen [enemigos comunes](#ene_com), así como algunos [chamanes](#chaman) y [trasgos](#trasgo).
+El jefe final será el [King](#king).
 #### 3.3 Personajes
 ##### 3.3.1 Personaje principal
 *Goblin Slayer* es el protagonista y recibe su nombre por su dedicación a matar goblins de manera exclusiva. Aprendió a utilizar magia y es habilidoso en el manejo de la espada y el escudo. Es inteligente, solitario y precavido. 
@@ -108,26 +113,26 @@ Los goblins son criaturas salvajes, sangrientas y sin piedad que se alojan en cu
 Estos enemigos se pueden clasificar en dos grupos: enemigos comunes y enemigos finales.
 - <a name ="ene_com"> **Enemigos comunes**</a>: Estos son los enemigos que se encontrarán en la cueva de manera usual.
 
-    - **Infantería**: Es poco más pequeño que el jugador, de constitución media. Hace las vaces de soldado raso; portan una maza y aramdura. Se aproximarán al jugador hasta una distancia en la que puedan comenzar el combate.
+    - **Infantería**: Es poco más pequeño que el jugador, de constitución media. Hace las veces de soldado raso; porta una maza y aramdura. Se aproximará al jugador hasta una distancia en la que puedan comenzar el combate (aproximadamente 2 *tiles*).
   <!-- - **Infantería**: Es considerado como enemigo común. Gracias a su vitalidad están dispuestos a resistir los golpes de aquellos que osen enfrentar a los *goblins*. No se mueven rápido, pero tampoco son lentos, por lo que un descuido puede ser el final. Portan una maza y llevan armadura. Perseguirán al jugador hasta estar cerca de él (una distancia mínima de 2 *tiles*) y cuando estén posicionados atacarán al jugador con todas su fuerzas, pero no de forma muy rápida.   -->
-   - **Kamikaze**: Es pequeño, frágil y muy rápido. Corre hacia el jugador para apuñalarlo de forma rabiosa cons su daga.
+   - **Kamikaze**: Es pequeño, frágil y muy rápido. Corre hacia el jugador para apuñalarlo de forma rabiosa con su daga cuando este a una distancia pequeña (aproximadamente 1 *tile*).
   <!-- - **Kamikaze**: Enemigo comune rápido y escurridizo. Tiene poca vida, pero su ataque puede ser letal. Persigue al jugador hasta estar a una distancia pequeña (aproximadamente un *tile* de distancia) y tras acercarse, efectuará golpes rápidos con su daga. Una vez se ha acercado al jugador será difícil huir de él, pues su agilidad le permite estar cerca de manera casi constante. -->
    - **Arquero**: Poco más pequeño que Infantería, de constitución muy delgada.
    Ataca a distancia con su arco. Intenta mantener siempre la distancia con el jugador(aproximadamente unos 5 *tiles*). Mientras dispara no puede disparar.
   <!-- - **Arquero**: Enemigo común con ataque a distancia largo (posicionado en plataformas inaccesibles por el jugador, por lo que no lo perseguirá). Unidad lenta y con poca vida, pero el daño se sus flechas y la lejanía de su posición le proporciona supervivencia ante las amenazas.    -->
   
-- **Enemigos finales**: Estos son enemigos más fuertes. Generalmente se encuentral al final del nivel y tiene propiedades especiales.
+- <a name="ene_fin">**Enemigos finales**</a>: Estos son enemigos más fuertes. Generalmente se encuentral al final del nivel y tiene propiedades especiales.
 
-    - **Chamán**: Es un mago, de la misma altura que el jugaodr y constitución delgada. Ataca a distancia con bolas de oscuridad que inflingen mucho daño.
+    - <a name= "chaman">**Chamán**</a>: Es un mago, de la misma altura que el jugaodr y constitución delgada. Ataca a distancia con bolas de oscuridad que inflingen mucho daño.
     Intentará siempre mantener la distancia con el jugador.
         <!-- - **Habilidades**: *Agujero negro* -->
 
-    - **Trasgo**: Es untanque, más alto que el jugador y de constitución muy fornida. Se mueven de forma lenta hacia el jugador y atacan con su enorme maza cuando está a rango. Además posee la habilidad *carga*.
-        - *Carga*: un desplazamiento horizontal que infligirá daño e inmovilizará un tiempo al jugador si no lo esquiva.
+    - <a name = "trasgo">**Trasgo**</a>: Es untanque, más alto que el jugador y de constitución muy fornida. Se mueven de forma lenta hacia el jugador y atacan con su enorme maza cuando está a rango (aproximadamente 3 tiles). Además posee la habilidad *carga*.
+        - **Carga**: un desplazamiento horizontal que infligirá daño e inmovilizará un tiempo al jugador si no lo esquiva.
         <!-- - **Trasgo**: Unidad muy pesada de los goblin y *Comandante* de *Kamikazes* y de *Infantería*. Son lentos, pero son grandes y fuertes. Gracias a su armadura y su físico poseen una vitalidad alta, además de poseer una maza grande y cubierta de pinchos con la que asestan grandes golpes. Esta unidad tratará de acercarse al jugador y lo atacará cuando esté a una distacia mínima (aproximadamente 3 tiles). Será el enemigo final del *Nivel 2*, pero tras superar éste se podrá encontrar en los niveles posteriores.
         - **Habilidades**: *Carga*. (Ver 3.3.3 Habilidades enemigas) -->
 
-    - **King**: Enemigo final del *Nivel 3* y del juego. Es el rey de los *goblins*. Es un personaje fuerte, habilidoso y rápido. Porta un hacha, junto con una armadura ligera y una corona que simboliza su posición jerárquica entre los *goblins*.
+    - <a name="king">**King**</a>: Enemigo final del *Nivel 3* y del juego. Es el rey de los *goblins*. Es un personaje fuerte, habilidoso y rápido. Porta un hacha, junto con una armadura ligera y una corona que simboliza su posición jerárquica entre los *goblins*.
 
         *King* tendrá a su disposición dos estados durante el combate: 
         - **Modo invocador**: Durante este modo, *King* será capaz de llamar (invocar) goblins para que se unan al combate, los cuales se instanciarán en posiciones preestablecidas.
