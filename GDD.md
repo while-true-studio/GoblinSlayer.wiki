@@ -1,1 +1,1 @@
-[v1.1]()
+[v1.1](https://github.com/while-true-studio/GoblinSlayer/wiki/GDD-v1.1)
