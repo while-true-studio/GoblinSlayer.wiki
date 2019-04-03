@@ -45,13 +45,10 @@ Interfaz que describe que el objeto puede morir.
 None
 
 ### API
-- OnDead
+- OnDead: Método que implementará el omportamiento cuando un objeto debe *morir*
   ```cs
   public void OnDead();
   ```
-  - **Resumen**: Método que implementará el omportamiento cuando un objeto debe *morir*
-  - **Parámetros**: `void`
-  - **Return**: `void`
   
 <!------------DEPRECATED------------------------------------>
 <!--
@@ -109,7 +106,7 @@ None
   ```
   - **Parámetros**
     - `int amount`: La cantidad de vida que se debe regenerar.
-- GetHP
+- GetHP: devuelve la cantidad de vida restante del GameObject
   ```cs
   public int GetHP();
   ```
