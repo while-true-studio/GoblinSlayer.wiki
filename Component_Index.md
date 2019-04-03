@@ -16,11 +16,10 @@ Este componente implica que el gameObject que lo posee puede recibir daño.
 #### Atributos
 None
 #### Métodos
-```cs
-public void OnAttack(int damage);
-```
-- OnAttack
-  - **Resumen**: Called to deal damage to the gameObject.  
+- OnAttack: Es dañado para inflingir daño al GameObject que lo posee.  
+  ```cs
+    public void OnAttack(int damage);
+    ```
   - **Parámetros**:
     - `int damage`: La cantidad de daño que el objeto debe recibir.
   - **Return**: `void`
