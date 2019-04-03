@@ -81,7 +81,7 @@ El comportamiento consiste en:
 ### Dependencias
 //TODO
 ### API
-Implements `IDead.OnDead()`
+Implementa `IDead.OnDead()`
 <!--------------------------------------------------------------->
 ## Health
 
@@ -181,30 +181,65 @@ None
   - **Parámetros**:
     - **Vector2** normalVector: el vector director(normalizado) del ataque.
 
+<!------------------------------------------------------------>
 ## PlayerController
 
 ### Resumen
+Este componente se encarga de gestionar el input para controlar al `Player`
 
 ### Dependencias
-
+- [Walker](#walker)
+- [Jumeper](#jumper)
 ### API
-
+#### Atributos
+- **KeyCode** leftKey: la tecla para moverse a la izquierda.
+- **KeyCode** rightKey: la tecla para moverse a la derecha.
+- **KeyCode** jumpKey: la tecla para saltar.
+- **KeyCode** switchModeKey: la tecla para cambiar de modo(guerrero/mago).
+- **KeyCode** attackKey: la tecla para atacar.
+- **KeyCode** defendKey: la tecla para defender
+- **KeyCode** menuKey: la tecla para abrir el menu.
+#### Métodos
+None
+<!------------------------------------------------------------>
 ## PlayerDead
-
+Implementación de [IDead](idead).
 ### Resumen
-
+Implementa el comportamiento del jugador al morir. Este comportamiento consiste en:
+- Reiniciar el nivel.
 ### Dependencias
-
+None
 ### API
-
+#### Atributos
+None
+#### Métodos
+Implementa `IDead.OnDead()`.
+<!------------------------------------------------------------>
 ## Projectile
 
 ### Resumen
-
+Define el comportamiento de un proyectil, el cual cosiste en:
+- Establecer la dirección del proyectil.
+- Disparar el proyectil en esa dirección en función de los atributos del mismo.
+- Cuando colisiona, destruir el GameObject y si con quién colisiona es un [Attackable](#attackable), le inflinje daño en función de los atributos que posea.
 ### Dependencias
+- [RigidBody2D](https://docs.unity3d.com/es/current/Manual/class-Rigidbody2D.html)
 
 ### API
-
+#### Atributos
+- **float** projectileSpeed: la velocidad con la que se debe disparar el proyectil.
+- **int** damage: La cantidad de daño que inflinge el proyectil al colisionar con un [Attackable](#attackable)
+#### Métodos
+- SetDirection: establece la direción en la que se debe disparar el proyectil
+  ```cs
+  public void SetDirection(Vector2 direction);
+  ```
+  - **Parámetros**:
+    - **Vector2** direction: Vector que determina la direción del disparo. *Nota*: Debe estar normalizado.
+- ShootYourSelf: Dispara el proyectil dueño de este componente.
+  ```cs
+  public void ShootYourSelf();
+  ```
 ## Rage
 
 ### Resumen
