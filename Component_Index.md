@@ -21,7 +21,7 @@ None
     public void OnAttack(int damage);
     ```
   - **Parámetros**:
-    - `int damage`: La cantidad de daño que el objeto debe recibir.
+    - **int** damage`: La cantidad de daño que el objeto debe recibir.
   - **Return**: `void`
 <!--------------------------------------------------------------->
 ## CameraBehabiour
@@ -91,21 +91,21 @@ Este componente se encarga de la gestión de la vida del GameObject.
 None
 ### API
 #### Atributos
-- `int maxHealth`: La cantidad máxima de vida.
-- `bool Alive`: `true` si el GameObject *está vivo* `false` en caso contrario.
+- **int** maxHealth: La cantidad máxima de vida.
+- **bool** Alive`: `true` si el GameObject *está vivo* `false` en caso contrario.
 #### Métodos
 - LoseHealth: Aplica daño y actualiza el estado del GameObject (vivo/muerto)
     ```cs
     public void LoseHealth(int amount);
     ```
   - **Parámetros**: 
-      - `int amount`: La cantidad de vida que debe perder el jugador
+      - **int** amount: La cantidad de vida que debe perder el jugador
 - RestoreHP: Recupera vida del GameObject.
   ```cs
   public void RestoreHP(int amount);
   ```
   - **Parámetros**
-    - `int amount`: La cantidad de vida que se debe regenerar.
+    - **int** amount: La cantidad de vida que se debe regenerar.
 - GetHP: devuelve la cantidad de vida restante del GameObject
   ```cs
   public int GetHP();
@@ -131,7 +131,7 @@ Hace saltar al GameObject que lo posee.
 
 ### API
 #### Atributos
-- `float jumpForce`: la fuerza con la que el GameObject debe saltar.
+- **float** jumpForce: la fuerza con la que el GameObject debe saltar.
 #### Métodos
 - Jump: Hace saltar al GameObject.
   ```cs
@@ -150,25 +150,36 @@ Características adicionales:
 None
 ### API
 #### Atributos
-- `float maxMana`: indica la cantidad máxima de maná.
-- `float currentMana`: indica la contidad actual de maná.
-- `float autoManaRegenRate`: la cantidad de mana que regenera por segundo.
+- **float** maxMana: indica la cantidad máxima de maná.
+- **float** currentMana: indica la contidad actual de maná.
+- **float** autoManaRegenRate: la cantidad de mana que regenera por segundo.
 #### Métodos
 - UseMana: usa, si puede, la cantidad de maná indicada
   ```cs
   public bool UseMana(float spellCost);
   ```
   - **Parámetros**:
-    - `float spellCost`: la cantidad de maná que se pretende gastar.
+    - **float** spellCost: la cantidad de maná que se pretende gastar.
   - **Returns**: `bool`, `true` si se ha podido gastar la cantidad de maná indicado, `false` en caso contrario.
 <!------------------------------------------------------------>
 ## MeleeAttacker
 
 ### Resumen
+Este componente permite al poseedor atacar a *melee*
 
 ### Dependencias
-
+None
 ### API
+#### Atributos
+- **float** range: El máximo alcance del ataque.
+- **int** damage`: La cantidad de daño que inflije a un [Attackable](#attackable).
+#### Métodos
+- MakeAttack: Ataca a todos los [Attackable](#attackalbe) que encuenta entre el objeto poseedor de este componente en el rango `range` en la direción dada.
+  ```cs
+  public void MakeAttack(Vector2 normalVector);
+  ```
+  - **Parámetros**:
+    - **Vector2** normalVector: el vector director(normalizado) del ataque.
 
 ## PlayerController
 
