@@ -1,0 +1,36 @@
+== Cheats
+
+Para usar los cheats necesitas hacerte con una distribución que los
+tenga habilitados. Para activar/desactivar los cheats pulsar la tecla
+`F3`
+
+=== Tabla de _cheats_
+
+[width="100%",cols="^50%,^50%",options="header",]
+|===
+|Short-cut |Function
+|`LCtrl + I` |Activa/Desactiva la invulnerabilidad del jugador
+
+|`LCtrl + M` |Activa/Desactiva el gasto de mana del jugador
+
+|`LCtrl+ Click Izq` |Elimina el enemigo sobre el que se ha clickeado
+
+|`LCtrl + U` |Bloquea/Desbloquea la cámara del jugador. Una vez
+desbloqueada se puede mover con las flechas del teclado
+
+|`LCtrl + T` |Teletrasporta al juagador a la posición del ratón
+
+|`LCtrl + N` |Desbloquea todos los niveles
+
+|`1` |Spawnea un goblin _Kamikaze_ en la posición del ratón
+
+|`2` |Spawnea un goblin _Infantería_ en la posición del ratón
+
+|`3` |Spawnea un goblin _Arquero_ en la posición del ratón
+
+|`4` |Spawnea un goblin _chaman_ en la posición del ratón
+
+|`5` |Spawnea un goblin _Trasgo_ en la posición del ratón
+
+|`6` |Spawnea un goblin _King_ en la posición del ratón
+|===
