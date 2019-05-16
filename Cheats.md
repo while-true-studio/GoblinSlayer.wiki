@@ -16,4 +16,4 @@ Para activar/desactivar los cheats pulsar la tecla `F3`
 |     3                   |   Spawnea un goblin* Arquero* en la posición del ratón    |
 |     4                   |   Spawnea un goblin* chaman* en la posición del ratón     |
 |     5                   |   Spawnea un goblin* Trasgo* en la posición del ratón     |
-|     6                   |   Spawnea un goblin* King* en la posición del ratón       |
+|     6                   |   Spawnea un goblin* King* en la posición del ratón (NOT IMPLEMENTED YET)|
